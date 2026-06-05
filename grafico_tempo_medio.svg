@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="500" viewBox="0 0 920 500">
+<style>text{font-family:Arial,Helvetica,sans-serif;font-size:13px}.title{font-size:20px;font-weight:700}.axis{stroke:#111;stroke-width:1.2}.grid{stroke:#ddd;stroke-width:1}</style>
+<rect x="0" y="0" width="920" height="500" fill="white"/>
+<text class="title" x="92" y="30">Tempo medio por tamanho de vetor</text>
+<line class="axis" x1="92" y1="422" x2="884" y2="422"/>
+<line class="axis" x1="92" y1="48" x2="92" y2="422"/>
+<line class="grid" x1="92" y1="422.00" x2="884" y2="422.00"/>
+<text text-anchor="end" x="82" y="426.00">10^-5</text>
+<line class="grid" x1="92" y1="368.57" x2="884" y2="368.57"/>
+<text text-anchor="end" x="82" y="372.57">10^-4</text>
+<line class="grid" x1="92" y1="315.14" x2="884" y2="315.14"/>
+<text text-anchor="end" x="82" y="319.14">10^-3</text>
+<line class="grid" x1="92" y1="261.71" x2="884" y2="261.71"/>
+<text text-anchor="end" x="82" y="265.71">10^-2</text>
+<line class="grid" x1="92" y1="208.29" x2="884" y2="208.29"/>
+<text text-anchor="end" x="82" y="212.29">10^-1</text>
+<line class="grid" x1="92" y1="154.86" x2="884" y2="154.86"/>
+<text text-anchor="end" x="82" y="158.86">10^0</text>
+<line class="grid" x1="92" y1="101.43" x2="884" y2="101.43"/>
+<text text-anchor="end" x="82" y="105.43">10^1</text>
+<line class="grid" x1="92" y1="48.00" x2="884" y2="48.00"/>
+<text text-anchor="end" x="82" y="52.00">10^2</text>
+<line class="grid" x1="92.00" y1="48" x2="92.00" y2="422"/>
+<text text-anchor="middle" x="92.00" y="447">1000</text>
+<line class="grid" x1="488.00" y1="48" x2="488.00" y2="422"/>
+<text text-anchor="middle" x="488.00" y="447">10000</text>
+<line class="grid" x1="884.00" y1="48" x2="884.00" y2="422"/>
+<text text-anchor="middle" x="884.00" y="447">100000</text>
+<text x="92" y="480">tamanho do vetor</text>
+<text x="16" y="32">tempo medio (s, escala log10)</text>
+<polyline fill="none" stroke="#d62728" stroke-width="2.3" points="92.00,297.78 488.00,190.69 884.00,97.31"/>
+<circle cx="92.00" cy="297.78" r="3.6" fill="#d62728"/>
+<circle cx="488.00" cy="190.69" r="3.6" fill="#d62728"/>
+<circle cx="884.00" cy="97.31" r="3.6" fill="#d62728"/>
+<line x1="675" y1="70" x2="703" y2="70" stroke="#d62728" stroke-width="2.3"/>
+<text x="711" y="74">Selection Sort</text>
+<polyline fill="none" stroke="#1f77b4" stroke-width="2.3" points="92.00,374.26 488.00,311.94 884.00,269.65"/>
+<circle cx="92.00" cy="374.26" r="3.6" fill="#1f77b4"/>
+<circle cx="488.00" cy="311.94" r="3.6" fill="#1f77b4"/>
+<circle cx="884.00" cy="269.65" r="3.6" fill="#1f77b4"/>
+<line x1="675" y1="94" x2="703" y2="94" stroke="#1f77b4" stroke-width="2.3"/>
+<text x="711" y="98">Merge Sort</text>
+<polyline fill="none" stroke="#2ca02c" stroke-width="2.3" points="92.00,377.63 488.00,315.46 884.00,274.28"/>
+<circle cx="92.00" cy="377.63" r="3.6" fill="#2ca02c"/>
+<circle cx="488.00" cy="315.46" r="3.6" fill="#2ca02c"/>
+<circle cx="884.00" cy="274.28" r="3.6" fill="#2ca02c"/>
+<line x1="675" y1="118" x2="703" y2="118" stroke="#2ca02c" stroke-width="2.3"/>
+<text x="711" y="122">Quick Sort</text>
+</svg>
